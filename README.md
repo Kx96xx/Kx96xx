@@ -14,4 +14,12 @@ requirements from the 3GPP specs, the agents write the code, I test on captures.
 - [ticketbench](https://github.com/Kx96xx/ticketbench): can an AI agent diagnose a mobile
   connectivity ticket from a capture? Scored without a model judge.
 
+**Open source contributions** (merged)
+
+- [Wireshark](https://gitlab.com/wireshark/wireshark/-/merge_requests?scope=all&state=merged&author_username=karlhulse15)
+  (3): PFCP request/response matching, TCAP parameter dissection and its spec references.
+- [Open5GS](https://github.com/open5gs/open5gs/pulls?q=is%3Apr+is%3Amerged+author%3AKx96xx)
+  (3): SMF crash when the charging system (Gy) answers late, PCC rule configuration
+  fixes, and the PCC rules configuration guide.
+
 [LinkedIn](https://www.linkedin.com/in/karl-hulse)
